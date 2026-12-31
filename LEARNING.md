@@ -18,3 +18,6 @@ Debugging: installs kept failing to compile numba/llvmlite.
 Cause — Mac is Apple Silicon (arm64) but Anaconda was the
 Intel build running under Rosetta, so no prebuilt packages
 matched. Fixed by installing Miniforge (arm64 native).
+
+Set up Python with conda or mamba and make an environment with scanpy, pandas, 
+matplotlib, jupyterlab. Export it to environment.yml.
